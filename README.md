@@ -138,7 +138,7 @@ flowchart LR
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayyanxdev&bg_color=0D1117&color=C9D1D9&line=34D399&point=FBBF24&area=true&hide_border=true" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayyanxdev&bg_color=0D1117&color=C9D1D9&line=34D399&point=FBBF24&area=true&hide_border=true" alt="GitHub activity graph"/>
 
 <br/><br/>
 
