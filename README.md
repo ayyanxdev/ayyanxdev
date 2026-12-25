@@ -1,28 +1,159 @@
-name: GitHub-Profile-3D-Contrib
+<!-- PROFILE README | ayyanxdev | Tokyo Night -->
 
-on:
-  schedule:
-    - cron: "0 18 * * *"
-  workflow_dispatch:
+<div align="center">
 
-permissions:
-  contents: write
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,55:3D59A1,100:BB9AF7&height=240&section=header&text=Syed%20Ayyan%20Haider&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Automation%20%C2%B7%20Backend%20%C2%B7%20Full-Stack&descSize=18&descAlignY=58&animation=fadeIn" alt="Syed Ayyan Haider - AI Automation, Backend and Full-Stack"/>
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
-    steps:
-      - uses: actions/checkout@v5
-      - uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-      - name: Commit & Push
-        run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A .
-          if git commit -m "generated"; then
-            git push
-          fi
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=800&color=7AA2F7&center=true&vCenter=true&width=750&height=55&lines=%F0%9F%91%8B+Hi%2C+I'm+Ayyan.;%F0%9F%A4%96+I+build+AI+assistants+and+automations.;%E2%9A%A1+Python+%2B+FastAPI+backends.;%F0%9F%9A%80+From+idea+to+working+product." alt="Hi, I'm Ayyan. I build AI assistants, automations and FastAPI backends."/>
+
+<img src="https://img.shields.io/badge/%F0%9F%92%BC%20Open%20to-internships%20%26%20junior%20roles-9ECE6A?style=for-the-badge&labelColor=1A1B27" alt="Open to internships and junior roles"/>
+
+<br/>
+
+<a href="https://linkedin.com/in/syed-ayyan-haider"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:ayyankazmi622@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.fiverr.com/s/emRjyDg"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
+
+</div>
+
+<br/>
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 Clinic AI Receptionist Pro
+
+**AI-powered clinic reception and appointment management**
+
+- 💬 Handles multi-step appointment conversations
+- 📅 Checks availability before confirming bookings
+- 🛡️ Connects AI replies with controlled backend actions
+- 📊 Staff settings, appointment tracking and escalation
+
+`Python` `FastAPI` `SQLAlchemy` `Pydantic` `SQLite` `Groq`
+
+<a href="https://github.com/ayyanxdev/clinic-ai-receptionist-pro"><img src="https://img.shields.io/badge/View%20code-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="View Clinic AI Receptionist Pro code"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 AI WhatsApp Business Assistant Pro
+
+**Turning customer conversations into business actions**
+
+- 💬 Routes messages into questions, orders and bookings
+- 🗃️ Stores conversations and business records
+- 📦 Tracks order and booking progress
+- 🔌 WhatsApp Cloud API integration is in progress
+
+`Python` `FastAPI` `SQLAlchemy` `SQLite` `Groq` `pytest`
+
+<a href="https://github.com/ayyanxdev/ai-whatsapp-business-assistant-pro"><img src="https://img.shields.io/badge/View%20code-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="View WhatsApp Assistant code"/></a>
+<a href="https://ai-whatsapp-business-assistant-pro.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-BB9AF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🕷️ Smart Web Scraper
+
+**Turning product pages into clean, structured data**
+
+- 🔎 Extracts names, prices, discounts, images and links where available
+- 📄 Exports to CSV, Excel and JSON
+
+`Python` `Web Scraping` `CSV` `Excel` `JSON`
+
+<a href="https://github.com/ayyanxdev/-smart-web-scraper"><img src="https://img.shields.io/badge/View%20code-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="View Smart Web Scraper code"/></a>
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,javascript,react,html,css&theme=dark" alt="Python, FastAPI, JavaScript, React, HTML, CSS"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=sqlite,postgresql,mongodb,git,github,docker,postman,vscode&theme=dark" alt="SQLite, PostgreSQL, MongoDB, Git, GitHub, Docker, Postman, VS Code"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/%F0%9F%A7%A0%20LLM%20Apps-3D59A1?style=for-the-badge" alt="LLM applications"/>
+<img src="https://img.shields.io/badge/%F0%9F%93%9A%20RAG-3D59A1?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20Agents-3D59A1?style=for-the-badge" alt="AI agents"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+<img src="https://img.shields.io/badge/%F0%9F%94%97%20REST%20APIs-3D59A1?style=for-the-badge" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/pytest-3D59A1?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"/>
+
+</div>
+
+## 👨‍💻 About me
+
+```python
+class Ayyan:
+    studying = "BSCS"
+    builds   = ["AI chatbots", "Booking systems", "Business automation", "Web scrapers"]
+    learning = ["OOP", "Testing", "React", "Docker", "Security basics"]
+    goal     = "Build useful products that solve real problems"
+```
+
+## 🔄 How my AI assistants work
+
+```mermaid
+flowchart LR
+    A["💬 Customer message"] --> B["⚡ FastAPI backend"]
+    B --> C["🧠 LLM via Groq"]
+    C --> D{"🛡️ Backend check"}
+    D -->|Valid| E["📅 Booking or order saved"]
+    D -->|Needs a person| F["🙋 Staff follow-up"]
+
+    classDef default fill:#1A1B27,stroke:#7AA2F7,stroke-width:2px,color:#FFFFFF
+    linkStyle default stroke:#BB9AF7,stroke-width:2px
+```
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph"/>
+
+<br/><br/>
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=ayyanxdev&theme=tokyonight&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayyanxdev&theme=tokyonight&layout=compact&hide_border=true&langs_count=6" alt="Most used languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ayyanxdev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayyanxdev&theme=tokyo-night&area=true&hide_border=true" alt="GitHub activity graph"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayyanxdev/ayyanxdev/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayyanxdev/ayyanxdev/output/github-snake.svg"/>
+  <img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ayyanxdev/ayyanxdev/output/github-snake.svg"/>
+</picture>
+
+</div>
+
+## 🤝 Let's work together
+
+<div align="center">
+
+**Hiring, or need a chatbot, booking system or automation?** 📩 [Email me](mailto:ayyankazmi622@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=ayyanxdev&style=flat-square&color=7AA2F7&label=%F0%9F%91%80+Profile+views" alt="Profile views"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,45:3D59A1,100:1A1B27&height=140&section=footer&text=Thanks%20for%20visiting%20%E2%9C%A8&fontSize=22&fontColor=FFFFFF&fontAlignY=72&animation=fadeIn" alt="Thanks for visiting"/>
+
+</div>
